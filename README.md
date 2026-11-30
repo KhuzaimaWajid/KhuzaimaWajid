@@ -10,26 +10,6 @@ Right now I'm building AI and full-stack side projects, and I'm looking for **Su
 
 ---
 
-### Featured Projects
-
-<!-- TODO: replace with the real repo URL before publishing -->
-**[Document Intelligence Platform](https://github.com/KhuzaimaWajid)** · `Python` `FAISS` `Sentence-Transformers`
-Ask questions about your own PDFs, text and Markdown files and get answers back with the sources they came from.
-
-**[SpectraLab](https://github.com/KhuzaimaWajid/spectralab)** · `Python` `pandas` `NumPy` `scikit-learn` `Streamlit`
-Interactive PCA explorer. Load a dataset and see the projections, how much variance each component explains, and which features drive it.
-
-**[Expense Tracker](https://github.com/KhuzaimaWajid/expense-tracker)** · `React` `TypeScript` `Express` `Prisma`
-Full-stack budgeting app with categories, budgets, recurring transactions and CSV export.
-
-**[WorkSafe Scan](https://github.com/KhuzaimaWajid/worksafe-scan)** · `React` `Node.js`
-QR check-in system for job sites and emergency drills, with a live attendance dashboard and exportable reports.
-
-**[Portfolio Analytics](https://github.com/KhuzaimaWajid/portfolio-analytics)** · `Flask` `Python`
-Compare tickers side by side and see risk and performance stats for a portfolio.
-
----
-
 ### My Tech Stack
 
 **Languages**
