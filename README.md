@@ -4,9 +4,7 @@
 
 I'm a third-year Computer Science student at the University of Guelph, with an area of emphasis in Artificial Intelligence.
 
-Before I got deep into code, I got deep into markets: I'm a funded prop trader and have placed in trading competitions. That's a big part of why I like building data tools: I want software that gives straight answers from messy numbers.
-
-Right now I'm building AI and full-stack side projects, and I'm looking for **Summer 2027 software engineering / AI-ML internships** (Toronto/GTA, Waterloo, Guelph, or remote).
+Right now, I'm looking for Summer 2027 software engineering and AI/ML internships, so if your team is hiring, let's talk.
 
 ---
 
@@ -44,8 +42,6 @@ Right now I'm building AI and full-stack side projects, and I'm looking for **Su
 ---
 
 ### Let's connect
-
-Always down to talk projects, AI, or markets. Feel free to reach out!
 
 <!-- TODO: confirm which LinkedIn URL is correct. The old README used two different ones. -->
 [![Website](https://img.shields.io/badge/khuzaima.dev-FF6B6B?style=for-the-badge&logo=google-chrome&logoColor=white)](https://khuzaima.dev)
