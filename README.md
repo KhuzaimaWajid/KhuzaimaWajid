@@ -4,7 +4,9 @@
 
 Third-year CS student at the University of Guelph, specializing in AI.
 
-Looking for Summer 2027 SWE and AI/ML internships. Get in touch →
+I build reliable back-end systems and have a background in prop trading.
+
+Looking for Summer 2027 SWE and AI/ML internships. [Get in touch →](mailto:mwajid@uoguelph.ca)
 
 ---
 
