@@ -2,9 +2,9 @@
 
 # Hey there, I'm Khuzaima!
 
-I'm a third-year Computer Science student at the University of Guelph, with an area of emphasis in Artificial Intelligence.
+Third-year CS student at the University of Guelph, specializing in AI.
 
-Right now, I'm looking for Summer 2027 software engineering and AI/ML internships, so if your team is hiring, let's talk.
+Looking for Summer 2027 SWE and AI/ML internships. Get in touch →
 
 ---
 
